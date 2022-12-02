@@ -1,6 +1,8 @@
 # Detailed program of the workshop
 
-### Block A: Overview of most common Iris functionality, and its hierarchy
+## What's (new) in Iris?
+
+### Block A1: Overview of most common Iris functionality, and its hierarchy
 
 ##### Data management
 * `+databank` package
@@ -30,33 +32,85 @@
 * `+dummy` package
 
 
-### Block B: Fundamental changes in Iris
+### Block A2: Fundamental changes in Iris and the reasons behind
 
-> * (Almost) everything is an object or a namespace (package)
->
-> * New front-end objects to replace older functionality, and the reasons behind
->
-> New object | to replace...
-> ---|---
-> `Series` | `tseries`
-> `Model`  | `model`
-> `Plan`   | `plan`
-> `Explanatory` | `rpteq`
-> `Dater
->
-> * Static constructors
->
-> * New front-end namespaces (packages)
+* (Almost) everything is an object or a namespace (package)
+
+* New front-end objects to replace older functionality, and the reasons behind
+
+New object | to replace...
+---|---
+`Series` | `tseries`
+`Model`  | `model`
+`Plan`   | `plan`
+`Explanatory` | `rpteq`
+`Dater`  | `dates` functions
+
+* Static constructors
+
+* New front-end namespaces (packages)
 
 New package | to replace
 ---|---
 `+databank` | `db...` functions
 `+rephrase` | `+report`
-`+x13`.     | `x13` function
-`+D
+`+x13`      | `x13` functions
+`+dater`    | `dates` functions
 
 
-### Block B
+* Why new implementation of time series?
+
+* Why new implementation of models and simulation plans?
+
+* Why a new reporting package?
+
+
+###  Block A3: New in-house algorithms
+
+* Kalman filter
+
+* Nonlinear solver: steady state, dynamic simulations
+
+* Time frames in simulation plans
+
+* Posterior simulator
+
+* System priors
+
+
+
+## Data managements
+
+### Block B1: The concept of databanks and time series in Iris
+
+### Block B2: Importing, downloading, exporting data
+
+### Block B3: Batch processing of data
+
+### Block B4: Time series manipulation, UV filtering, X13
+
+
+## Empirical time series modeling, dealing with overfitting
+
+### Block C1: Vector autoregressions, dynamic factor models
+
+### Block C2: Shrinkage estimators for VARs
+
+### Block C3: Mixed-frequency models and conditional forecasting
+
+### Block C4: Time-domain and frequency-domain properties
+
+
+
+## Structural modeling
+
+#### Block D1: Using Iris preparer to build more complex models
+
+#### Block D2: Nonlinear models - steady state
+
+#### Block D3: Nonlinear models - dynamic simulations
+
+#### Block D4: Bayesian estimation with system priors
 
 
 
