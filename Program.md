@@ -1,6 +1,8 @@
 # Detailed program of the workshop
 
-## What's (new) in Iris?
+* [whats-new-in-iris]
+
+## A. What's (new) in Iris?
 
 ### Block A1: Overview of most common Iris functionality, and its hierarchy
 
