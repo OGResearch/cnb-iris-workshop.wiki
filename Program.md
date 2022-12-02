@@ -116,11 +116,11 @@ New package | to replace
 
 ### Block C1: Vector autoregressions, dynamic factor models
 * Specifying VARs, DFMs, VARs with exogenous variables
-* Estimating VARs and DFMs
+* Plain vanilla estimation of VARs and DFMs
 * Filtering and simulating VARs
 
 ### Block C2: Shrinkage estimators for VARs
-* Prior dummy observations
+* Constructing and adding prior dummy observations: why and how
 * Litterman priors, asymptotic mean priors, sum of coefficients priors
 * Resampling from VARs
 
@@ -132,6 +132,7 @@ New package | to replace
 ### Block C4: Time-domain and frequency-domain properties
 * Autocovariance and autocorrelation functions
 * Power spectrum and spectral density functions
+* Bootstrapping and resampling VARs
 
 ---
 
