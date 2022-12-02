@@ -3,8 +3,8 @@
 
 Main topic areas
 
-* [[What's (new) in Iris|whats-new-in-iris]]
-* [[Data management|data-management]]
+* [[What's (new) in Iris|#whats-new-in-iris]]
+* [[Data management|#data-management]]
 
 
 ---
