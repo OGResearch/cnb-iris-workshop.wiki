@@ -1,6 +1,14 @@
 # Detailed program of the workshop
 
-* [whats-new-in-iris]
+
+Main topic areas
+
+* [[What's (new) in Iris|whats-new-in-iris]]
+* [[Data management|data-management]]
+
+
+---
+
 
 ## A. What's (new) in Iris?
 
@@ -81,7 +89,7 @@ New package | to replace
 
 
 
-## Data managements
+## Data management
 
 ### Block B1: The concept of databanks and time series in Iris
 
