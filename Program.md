@@ -86,7 +86,7 @@ New package | to replace
 
 ---
 
-## Data management
+## B. Data management
 
 #### Block B1: The concept of databanks, dates and time series in Iris
 * Matlab structs as databanks
@@ -113,7 +113,7 @@ New package | to replace
 
 ---
 
-## Empirical time series modeling
+## C. Empirical time series modeling
 
 #### Block C1: Vector autoregressions, dynamic factor models
 * Specifying VARs, DFMs, VARs with exogenous variables
@@ -137,7 +137,7 @@ New package | to replace
 
 ---
 
-## Structural modeling
+## D. Structural modeling
 
 #### Block D1: Using Iris preparer to build more complex models
 
@@ -171,7 +171,7 @@ New package | to replace
 
 ---
 
-## Reporting
+## E. Reporting
 
 #### Block E1: On-screen plotting
 * `Chartpack` object
