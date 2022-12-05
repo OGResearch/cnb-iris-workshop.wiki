@@ -15,7 +15,7 @@ Main topic areas
 
 ## A. What's (new) in Iris?
 
-#### Block A1: Overview of most common Iris functionality, and its hierarchy
+#### Block A1 [Quick overview]: Overview of most common Iris functionality, and its hierarchy
 
 Data management
 * `+databank` package
@@ -74,7 +74,7 @@ New package | to replace
 * Why a new reporting package?
 
 
-####  Block A3: New in-house algorithms
+####  Block A3 [Quick overview]: New in-house algorithms
 * Kalman filter
 * Nonlinear solver in steady state
 * Nonlinear solver in dynamic simulations: stacked-time vs period-by-period
@@ -113,7 +113,7 @@ New package | to replace
 
 ---
 
-## C. Empirical time series modeling
+## C. [Lower priority than D] Empirical time series modeling
 
 #### Block C1: Vector autoregressions, dynamic factor models
 * Specifying VARs, DFMs, VARs with exogenous variables
@@ -137,7 +137,7 @@ New package | to replace
 
 ---
 
-## D. Structural modeling
+## D. [Higher priority than C] Structural modeling
 
 #### Block D1: Using Iris preparer to build more complex models
 
